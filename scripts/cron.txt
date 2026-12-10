@@ -1,0 +1,11 @@
+PATH=/home/ubuntu/exam_DUARTE/exam_bash/exam_Bash_MLOps/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+# 1. Collect raw data every minute
+* * * * * cd /home/ubuntu/exam_DUARTE/exam_bash/exam_Bash_MLOps && ./scripts/collect.sh
+
+# 2. Preprocess raw data every minute
+* * * * * cd /home/ubuntu/exam_DUARTE/exam_bash/exam_Bash_MLOps && ./scripts/preprocessed.sh
+
+# 3. Train model every minute
+* * * * * cd /home/ubuntu/exam_DUARTE/exam_bash/exam_Bash_MLOps && ./scripts/train.sh
+

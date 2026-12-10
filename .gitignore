@@ -1,0 +1,7 @@
+
+# Ignore CSVs and logs (escape spaces with \ )
+*.csv
+data/**/*.csv
+*.log
+*.logs
+logs/

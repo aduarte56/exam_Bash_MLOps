@@ -76,7 +76,7 @@ for col in ["timestamp", "model", "sales"]:
         issues.append(f"missing column '{col}'")
 
 if "timestamp" in df.columns:
-    df["timestamp"] = pd.to_datetime(df["timestamp"], errors="coerce")
+    df["timestamp"] = pd.to_datetime(df["timestamp"],format="mixed", utc=True, errors="coerce")
     bad_dates = int(df["timestamp"].isna().sum())
     if bad_dates > 0:
         issues.append(f"{bad_dates} invalid timestamp(s)")

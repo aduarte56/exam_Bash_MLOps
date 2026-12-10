@@ -20,3 +20,93 @@ le modèle standard et avec un horodatage pour les versions ultérieures.
 Les métriques du modèle sont enregistrées dans les logs du script.
 -------------------------------------------------------------------------------
 """
+import os
+import pickle
+from datetime import datetime
+import numpy as np
+import pandas as pd
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+from sklearn.model_selection import train_test_split
+from xgboost import XGBRegressor
+
+
+#Setting the necessary variables: 
+# Main variables
+logfile = "logs/train.logs"
+processed_folder = "data/processed"
+model_folder = "model"
+base_model_path = os.path.join(model_folder, "model.pkl")
+runtime = datetime.now().strftime("%Y%m%d_%H%M")
+path_to_recent_model = os.path.join(model_folder, f"model_{runtime}.pkl")
+
+def write_log(log):
+    starting_time = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    with open(logfile, "a", encoding="utf-8") as f:
+        f.write(f"[{starting_time}] {log}\n")
+
+write_log("----Training Starts Now----")
+
+# 1. Find latest CSV in data/raw/
+csv_files = []
+for name in os.listdir(processed_folder):
+    if name.endswith(".csv"):
+        csv_files.append(os.path.join(processed_folder, name))
+
+if len(csv_files) == 0:
+    write_log(f"ERROR SUMMARY: No .csv files found in {processed_folder}")
+    raise SystemExit(1)
+
+latest_file = max(csv_files, key=os.path.getmtime)
+write_log(f"Using latest file: {latest_file}")
+
+# 2. Load and prepare data
+df = pd.read_csv(latest_file)
+
+#Making sure all columns are in the df
+for col in ["timestamp","model", "sales"]:
+   if col not in df.columns:
+      raise ValueError(f"Missing required column '{col}' in {latest_file}")
+#Setting a categorical value for the models
+df["gpu_code"] = df["model"].astype(str).str.strip().astype("category").cat.codes
+
+
+if len(df) < 2:
+   raise ValueError("Not enough valid rows to train and evaluate the model")
+
+# 3. Split into train and test sets (fall back to full set when dataset is very small)
+X = df[["gpu_code"]]
+y = df["sales"]
+
+X_train, X_test, y_train, y_test = train_test_split(
+            X, y, test_size=0.2, random_state=42  )
+
+# 3. Train the XGBoost model
+xgb = XGBRegressor(
+   n_estimators=50,
+   max_depth=3,
+   learning_rate=0.1,
+   random_state=42,
+)
+xgb.fit(X_train, y_train)
+
+
+# 4. Evaluate model (RMSE, MAE, R²)
+preds = xgb.predict(X_test)
+rmse = float(np.sqrt(mean_squared_error(y_test, preds)))
+mae = float(mean_absolute_error(y_test, preds))
+r2 = float(r2_score(y_test, preds))
+
+metrics_summary = f"RMSE={rmse:.4f} | MAE={mae:.4f} | R2={r2:.4f}"
+print(metrics_summary)
+write_log(f"Metrics ({latest_file}): {metrics_summary}")
+
+# 5. Save model.pkl if missing, otherwise model_YYYYMMDD_HHMM.pkl
+if not os.path.exists(base_model_path):
+   target_model_path = base_model_path
+else:
+   target_model_path = path_to_recent_model
+
+with open(path_to_recent_model, "wb") as f:
+   pickle.dump(xgb, f)
+
+write_log(f"SUMMARY: Saved model to {target_model_path} ({metrics_summary})")

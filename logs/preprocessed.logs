@@ -20,3 +20,53 @@
 [2026-12-10 11:29:12] ----Finish preprocessing----
 [] Finished scripts/preprocessed.sh (exit=0, OK)
 ====End [20261210_1129] ====
+====Run preprocessed.sh script at [20261210_1322] ====
+[20261210_1322] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261210_1322] ====
+====Run preprocessed.sh script at [20261210_1323] ====
+[20261210_1323] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261210_1323] ====
+====Run preprocessed.sh script at [20261210_1324] ====
+[20261210_1324] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261210_1324] ====
+====Run preprocessed.sh script at [20261210_1325] ====
+[20261210_1325] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261210_1325] ====
+====Run preprocessed.sh script at [20261210_1326] ====
+[20261210_1326] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261210_1326] ====
+[2026-12-10 13:32:02] ----Start preprocessing----
+[2026-12-10 13:32:02] Using latest file: data/raw/sales_20261210_1326.csv
+[2026-12-10 13:32:02] SUMMARY: 3 issues: split 1 glued record(s); 5 invalid timestamp(s); removed 5 bad/duplicate row(s) | saved 500 rows to data/processed/sales_processed_20261210_1332.csv
+[2026-12-10 13:32:02] ----Finish preprocessing----
+[2026-12-10 13:50:35] ----Start preprocessing----
+[2026-12-10 13:50:35] Using latest file: data/raw/sales_20261210_1326.csv
+[2026-12-10 13:50:35] SUMMARY: 1 issues: split 1 glued record(s) | saved 505 rows to data/processed/sales_processed_20261210_1350.csv
+[2026-12-10 13:50:35] ----Finish preprocessing----
+====Run preprocessed.sh script at [20261210_1355] ====
+[20261210_1355] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261210_1355] ====
+====Run preprocessed.sh script at [20261210_1356] ====
+[20261210_1356] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261210_1356] ====
+====Run preprocessed.sh script at [20261210_1358] ====
+[2026-12-10 13:58:13] ----Start preprocessing----
+[2026-12-10 13:58:13] Using latest file: data/raw/sales_20261210_1356.csv
+[2026-12-10 13:58:13] SUMMARY: 1 issues: split 1 glued record(s) | saved 505 rows to data/processed/sales_processed_20261210_1358.csv
+[2026-12-10 13:58:13] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261210_1358] ====
+====Run preprocessed.sh script at [20261210_1407] ====
+[2026-12-10 14:07:02] ----Start preprocessing----
+[2026-12-10 14:07:02] Using latest file: data/raw/sales_20261210_1407.csv
+[2026-12-10 14:07:02] SUMMARY: 1 issues: split 1 glued record(s) | saved 505 rows to data/processed/sales_processed_20261210_1407.csv
+[2026-12-10 14:07:02] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261210_1407] ====
+====Run preprocessed.sh script at [20261210_1408] ====
+[2026-12-10 14:08:01] ----Start preprocessing----
+[2026-12-10 14:08:01] Using latest file: data/raw/sales_20261210_1408.csv
+[2026-12-10 14:08:01] SUMMARY: 1 issues: split 1 glued record(s) | saved 505 rows to data/processed/sales_processed_20261210_1408.csv
+[2026-12-10 14:08:01] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261210_1408] ====
