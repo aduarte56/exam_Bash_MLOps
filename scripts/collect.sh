@@ -51,7 +51,7 @@ do
     url="http://0.0.0.0:5000/$model"
 
     # Fetching the data with curl (-s silent, -f failure)
-    sales=$(curl -sf "$url")
+    sales=$(curl -sf "$url"| tr -d '\r' | xargs)
     status=$?
 
     if [ "$status" -eq 0 ] && [ -n "$sales" ]; then

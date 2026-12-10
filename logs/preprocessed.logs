@@ -1,0 +1,22 @@
+[2026-12-10 10:49:18] ----Start preprocessing----
+[2026-12-10 10:49:41] Using latest file: data/raw/sales_20261210_0923.csv
+[2026-12-10 11:12:51] Using latest file: data/raw/sales_20261210_1109.csv
+====Run preprocessed.sh script at [20261210_1126] ====
+[2026-12-10 11:26:52] ----Start preprocessing----
+[2026-12-10 11:26:52] Using latest file: data/raw/sales_20261210_1109.csv
+[2026-12-10 11:26:52] ERROR: Failed to save data/processed/sales_processed_20261210_1126.csv (name 'output_path' is not defined)
+[20261210_1126] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261210_1126] ====
+====Run preprocessed.sh script at [20261210_1128] ====
+[2026-12-10 11:28:40] ----Start preprocessing----
+[2026-12-10 11:28:40] Using latest file: data/raw/sales_20261210_1109.csv
+[2026-12-10 11:28:40] ERROR: Failed to save data/processed/sales_processed_20261210_1128.csv (Cannot save file into a non-existent directory: 'data/processed')
+[20261210_1128] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261210_1128] ====
+====Run preprocessed.sh script at [20261210_1129] ====
+[2026-12-10 11:29:12] ----Start preprocessing----
+[2026-12-10 11:29:12] Using latest file: data/raw/sales_20261210_1109.csv
+[2026-12-10 11:29:12] SUMMARY: 3 issues: split 1 glued record(s); 5 invalid timestamp(s); removed 5 bad/duplicate row(s) | saved 500 rows to data/processed/sales_processed_20261210_1129.csv
+[2026-12-10 11:29:12] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261210_1129] ====
