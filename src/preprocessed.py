@@ -104,6 +104,13 @@ removed_rows = before_rows - len(df)
 if removed_rows > 0:
     issues.append(f"removed {removed_rows} bad/duplicate row(s)")
 
+#as for the test, drop the timestamp column and turn the model column into a dummy variable
+df = df.drop(columns=["timestamp"], errors="ignore")
+df = pd.get_dummies(df, columns=["model"], dtype=int)
+df = df.dropna()
+for col in df.columns:
+    df[col] = df[col].astype(int)
+
 #5. Saving the file
 try:
     df.to_csv(output_file, index=False)

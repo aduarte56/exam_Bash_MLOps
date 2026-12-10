@@ -11,3 +11,20 @@ venv/
 model/
 *.pkl
 *.joblib
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+logs/
+*.log
+
+# Logs
+logs/
+*.logs
+
+# Logs
+logs/
+.venv

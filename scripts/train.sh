@@ -21,7 +21,7 @@ python3 src/train.py
 status=$?
 
 if [ "$status" -eq 0 ]; then
-	echo "[$timestampecho] Finished scripts/train.sh (exit=0, OK)" >> "$log_file"
+	echo "[$timestamp] Finished scripts/train.sh (exit=0, OK)" >> "$log_file"
 else
 	echo "[$timestamp] Tried scripts/train.sh but failed (exit=$status, ERROR)" >> "$log_file"
 fi

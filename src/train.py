@@ -63,18 +63,17 @@ write_log(f"Using latest file: {latest_file}")
 df = pd.read_csv(latest_file)
 
 #Making sure all columns are in the df
-for col in ["timestamp","model", "sales"]:
-   if col not in df.columns:
-      raise ValueError(f"Missing required column '{col}' in {latest_file}")
-#Setting a categorical value for the models
-df["gpu_code"] = df["model"].astype(str).str.strip().astype("category").cat.codes
+if "sales" not in df.columns:
+    raise ValueError(f"Missing required column 'sales' in {latest_file}")
 
+feature_cols = [c for c in df.columns if c.startswith("model_")]
+if not feature_cols:
+    raise ValueError(f"Missing required 'model_*' feature columns in {latest_file}")
 
 if len(df) < 2:
-   raise ValueError("Not enough valid rows to train and evaluate the model")
+    raise ValueError("Not enough valid rows to train and evaluate the model")
 
-# 3. Split into train and test sets (fall back to full set when dataset is very small)
-X = df[["gpu_code"]]
+X = df[feature_cols]
 y = df["sales"]
 
 X_train, X_test, y_train, y_test = train_test_split(
@@ -108,5 +107,9 @@ else:
 
 with open(path_to_recent_model, "wb") as f:
    pickle.dump(xgb, f)
+
+#for tests: update the model.pkg with the latest version of the model
+from pathlib import Path
+Path("model/model.pkl").write_bytes(target_model_path.read_bytes())
 
 write_log(f"SUMMARY: Saved model to {target_model_path} ({metrics_summary})")
