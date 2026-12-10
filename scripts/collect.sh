@@ -44,6 +44,9 @@ cp data/raw/sales_data.csv "$output_file"
 #starts the logging process for the collection
 echo "====Run [$timestamp] | Output: $output_file====" >> "$log_file"
 
+if [ -s "$output_file" ] && [ "$(tail -c 1 "$output_file")" != $'\n' ]; then
+    printf '\n' >> "$output_file"
+fi
 #Requesting information on the graphic cards from the API
 for model in rtx3060 rtx3070 rtx3080 rtx3090 rx6700
 do
