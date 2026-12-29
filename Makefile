@@ -1,8 +1,15 @@
-.PHONY: tests
+.PHONY: bash collect preprocess train tests all
 
-bash:
-	make bash
+bash: collect preprocess train
 
+collect:
+	bash scripts/collect.sh
+
+preprocess:
+	bash scripts/preprocessed.sh
+
+train:
+	bash scripts/train.sh
 
 
 tests:
@@ -11,6 +18,5 @@ tests:
 	pytest tests/test_model.py
 	
 
-all: 
-	make tests
-	make all
+all: bash tests
+	

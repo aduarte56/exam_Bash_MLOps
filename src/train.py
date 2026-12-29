@@ -110,6 +110,6 @@ with open(path_to_recent_model, "wb") as f:
 
 #for tests: update the model.pkg with the latest version of the model
 from pathlib import Path
-Path("model/model.pkl").write_bytes(target_model_path.read_bytes())
+Path("model/model.pkl").write_bytes(Path(target_model_path).read_bytes())
 
 write_log(f"SUMMARY: Saved model to {target_model_path} ({metrics_summary})")

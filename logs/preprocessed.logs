@@ -70,3 +70,90 @@
 [2026-12-10 14:08:01] ----Finish preprocessing----
 [] Finished scripts/preprocessed.sh (exit=0, OK)
 ====End [20261210_1408] ====
+====Run preprocessed.sh script at [20261210_1425] ====
+[2026-12-10 14:25:02] ----Start preprocessing----
+[2026-12-10 14:25:02] Using latest file: data/raw/sales_20261210_1425.csv
+[2026-12-10 14:25:02] SUMMARY: OK | saved 505 rows to data/processed/sales_processed_20261210_1425.csv | no issues
+[2026-12-10 14:25:02] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261210_1425] ====
+====Run preprocessed.sh script at [20261210_1433] ====
+[2026-12-10 14:33:43] ----Start preprocessing----
+[2026-12-10 14:33:43] Using latest file: data/raw/sales_20261210_1425.csv
+[2026-12-10 14:33:43] SUMMARY: OK | saved 505 rows to data/processed/sales_processed_20261210_1433.csv | no issues
+[2026-12-10 14:33:43] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261210_1433] ====
+====Run preprocessed.sh script at [20261210_1447] ====
+[2026-12-10 14:47:02] ----Start preprocessing----
+[2026-12-10 14:47:02] Using latest file: data/raw/sales_20261210_1447.csv
+[2026-12-10 14:47:02] SUMMARY: OK | saved 505 rows to data/processed/sales_processed_20261210_1447.csv | no issues
+[2026-12-10 14:47:02] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261210_1447] ====
+====Run preprocessed.sh script at [20261229_1133] ====
+[20261229_1133] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261229_1133] ====
+====Run preprocessed.sh script at [20261229_1134] ====
+[20261229_1134] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261229_1134] ====
+====Run preprocessed.sh script at [20261229_1135] ====
+[20261229_1135] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261229_1135] ====
+====Run preprocessed.sh script at [20261229_1135] ====
+[20261229_1135] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261229_1135] ====
+====Run preprocessed.sh script at [20261229_1139] ====
+[2026-12-29 11:39:29] ----Start preprocessing----
+[2026-12-29 11:39:29] Using latest file: data/raw/sales_20261229_1139.csv
+[2026-12-29 11:39:29] SUMMARY: OK | saved 500 rows to data/processed/sales_processed_20261229_1139.csv | no issues
+[2026-12-29 11:39:29] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261229_1139] ====
+====Run preprocessed.sh script at [20261229_1142] ====
+[2026-12-29 11:42:07] ----Start preprocessing----
+[2026-12-29 11:42:07] Using latest file: data/raw/sales_20261229_1142.csv
+[2026-12-29 11:42:07] SUMMARY: OK | saved 500 rows to data/processed/sales_processed_20261229_1142.csv | no issues
+[2026-12-29 11:42:07] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261229_1142] ====
+====Run preprocessed.sh script at [20261229_1148] ====
+[2026-12-29 11:48:23] ----Start preprocessing----
+[2026-12-29 11:48:23] Using latest file: data/raw/sales_20261229_1148.csv
+[2026-12-29 11:48:23] SUMMARY: OK | saved 500 rows to data/processed/sales_processed_20261229_1148.csv | no issues
+[2026-12-29 11:48:23] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261229_1148] ====
+====Run preprocessed.sh script at [20261229_1149] ====
+[2026-12-29 11:49:26] ----Start preprocessing----
+[2026-12-29 11:49:26] Using latest file: data/raw/sales_20261229_1149.csv
+[2026-12-29 11:49:26] SUMMARY: OK | saved 500 rows to data/processed/sales_processed_20261229_1149.csv | no issues
+[2026-12-29 11:49:26] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261229_1149] ====
+====Run preprocessed.sh script at [20261229_1152] ====
+[20261229_1152] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261229_1152] ====
+====Run preprocessed.sh script at [20261229_1152] ====
+[20261229_1152] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261229_1152] ====
+====Run preprocessed.sh script at [20261229_1153] ====
+[20261229_1153] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261229_1153] ====
+====Run preprocessed.sh script at [20261229_1155] ====
+[20261229_1155] Tried scripts/preprocessed.sh but failed (exit=1, ERROR)
+====End [20261229_1155] ====
+====Run preprocessed.sh script at [20261229_1157] ====
+[2026-12-29 11:57:09] ----Start preprocessing----
+[2026-12-29 11:57:09] Using latest file: data/raw/sales_20261229_1157.csv
+[2026-12-29 11:57:09] SUMMARY: OK | saved 500 rows to data/processed/sales_processed_20261229_1157.csv | no issues
+[2026-12-29 11:57:09] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261229_1157] ====
+====Run preprocessed.sh script at [20261229_1200] ====
+[2026-12-29 12:00:05] ----Start preprocessing----
+[2026-12-29 12:00:05] Using latest file: data/raw/sales_20261229_1200.csv
+[2026-12-29 12:00:05] SUMMARY: OK | saved 500 rows to data/processed/sales_processed_20261229_1200.csv | no issues
+[2026-12-29 12:00:05] ----Finish preprocessing----
+[] Finished scripts/preprocessed.sh (exit=0, OK)
+====End [20261229_1200] ====

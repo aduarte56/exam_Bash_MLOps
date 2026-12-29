@@ -88,3 +88,115 @@
 2026-12-10 14:08:01 | Model: rtx3090 | Sales: 10 | Status: OK
 2026-12-10 14:08:01 | Model: rx6700 | Sales: 5 | Status: OK
 ====End [20261210_1408] ====
+====Run [20261210_1425] | Output: data/raw/sales_20261210_1425.csv====
+2026-12-10 14:25:01 | Model: rtx3060 | Sales: 9 | Status: OK
+2026-12-10 14:25:02 | Model: rtx3070 | Sales: 15 | Status: OK
+2026-12-10 14:25:02 | Model: rtx3080 | Sales: 15 | Status: OK
+2026-12-10 14:25:02 | Model: rtx3090 | Sales: 15 | Status: OK
+2026-12-10 14:25:02 | Model: rx6700 | Sales: 1 | Status: OK
+====End [20261210_1425] ====
+====Run [20261210_1447] | Output: data/raw/sales_20261210_1447.csv====
+2026-12-10 14:47:01 | Model: rtx3060 | Sales: 17 | Status: OK
+2026-12-10 14:47:01 | Model: rtx3070 | Sales: 2 | Status: OK
+2026-12-10 14:47:01 | Model: rtx3080 | Sales: 2 | Status: OK
+2026-12-10 14:47:01 | Model: rtx3090 | Sales: 8 | Status: OK
+2026-12-10 14:47:02 | Model: rx6700 | Sales: 5 | Status: OK
+====End [20261210_1447] ====
+====Run [20261229_1133] | Output: data/raw/sales_20261229_1133.csv====
+2026-12-29 11:33:34 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:33:34 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:33:34 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:33:34 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:33:34 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1133] ====
+====Run [20261229_1134] | Output: data/raw/sales_20261229_1134.csv====
+2026-12-29 11:34:05 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:34:05 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:34:05 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:34:05 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:34:05 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1134] ====
+====Run [20261229_1135] | Output: data/raw/sales_20261229_1135.csv====
+2026-12-29 11:35:32 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:35:32 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:35:32 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:35:32 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:35:32 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1135] ====
+====Run [20261229_1135] | Output: data/raw/sales_20261229_1135.csv====
+2026-12-29 11:35:52 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:35:52 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:35:52 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:35:52 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:35:53 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1135] ====
+====Run [20261229_1139] | Output: data/raw/sales_20261229_1139.csv====
+2026-12-29 11:39:28 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:39:28 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:39:28 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:39:28 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:39:28 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1139] ====
+====Run [20261229_1142] | Output: data/raw/sales_20261229_1142.csv====
+2026-12-29 11:42:07 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:42:07 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:42:07 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:42:07 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:42:07 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1142] ====
+====Run [20261229_1148] | Output: data/raw/sales_20261229_1148.csv====
+2026-12-29 11:48:20 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:48:20 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:48:20 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:48:20 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:48:20 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1148] ====
+====Run [20261229_1149] | Output: data/raw/sales_20261229_1149.csv====
+2026-12-29 11:49:25 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:49:25 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:49:25 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:49:25 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:49:25 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1149] ====
+====Run [20261229_1152] | Output: data/raw/sales_20261229_1152.csv====
+2026-12-29 11:52:20 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:52:20 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:52:20 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:52:20 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:52:20 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1152] ====
+====Run [20261229_1152] | Output: data/raw/sales_20261229_1152.csv====
+2026-12-29 11:52:40 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:52:40 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:52:40 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:52:40 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:52:40 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1152] ====
+====Run [20261229_1153] | Output: data/raw/sales_20261229_1153.csv====
+2026-12-29 11:53:06 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:53:06 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:53:06 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:53:06 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:53:06 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1153] ====
+====Run [20261229_1155] | Output: data/raw/sales_20261229_1155.csv====
+2026-12-29 11:55:01 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:55:01 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:55:01 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:55:01 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:55:01 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1155] ====
+====Run [20261229_1157] | Output: data/raw/sales_20261229_1157.csv====
+2026-12-29 11:57:08 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:57:08 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:57:08 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:57:08 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 11:57:08 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1157] ====
+====Run [20261229_1200] | Output: data/raw/sales_20261229_1200.csv====
+2026-12-29 12:00:02 | Model: rtx3060 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 12:00:02 | Model: rtx3070 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 12:00:02 | Model: rtx3080 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 12:00:02 | Model: rtx3090 | Sales: N/A | Status: ERROR (curl exit code 0)
+2026-12-29 12:00:02 | Model: rx6700 | Sales: N/A | Status: ERROR (curl exit code 0)
+====End [20261229_1200] ====

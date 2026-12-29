@@ -47,3 +47,90 @@
 [2026-12-10 14:08:03] SUMMARY: Saved model to model/model.pkl (RMSE=6.1490 | MAE=5.4007 | R2=0.0425)
 [] Finished scripts/train.sh (exit=0, OK)
 ====End [20261210_1408] ====
+====Run train.sh script at [20261210_1425] ====
+[2026-12-10 14:25:05] ----Training Starts Now----
+[2026-12-10 14:25:05] Using latest file: data/processed/sales_processed_20261210_1425.csv
+[2026-12-10 14:25:05] Metrics (data/processed/sales_processed_20261210_1425.csv): RMSE=6.0997 | MAE=5.3730 | R2=0.0389
+[2026-12-10 14:25:05] SUMMARY: Saved model to model/model.pkl (RMSE=6.0997 | MAE=5.3730 | R2=0.0389)
+[] Finished scripts/train.sh (exit=0, OK)
+====End [20261210_1425] ====
+====Run train.sh script at [20261210_1435] ====
+[2026-12-10 14:35:32] ----Training Starts Now----
+[2026-12-10 14:35:32] Using latest file: data/processed/sales_processed_20261210_1433.csv
+[20261210_1435] Tried scripts/train.sh but failed (exit=1, ERROR)
+====End [20261210_1435] ====
+[2026-12-10 14:36:44] ----Training Starts Now----
+[2026-12-10 14:36:44] Using latest file: data/processed/sales_processed_20261210_1433.csv
+[2026-12-10 14:38:23] ----Training Starts Now----
+[2026-12-10 14:38:23] Using latest file: data/processed/sales_processed_20261210_1433.csv
+[2026-12-10 14:40:29] ----Training Starts Now----
+[2026-12-10 14:40:29] Using latest file: data/processed/sales_processed_20261210_1433.csv
+[2026-12-10 14:40:29] Metrics (data/processed/sales_processed_20261210_1433.csv): RMSE=6.0995 | MAE=5.3728 | R2=0.0390
+[2026-12-10 14:40:29] SUMMARY: Saved model to model/model.pkl (RMSE=6.0995 | MAE=5.3728 | R2=0.0390)
+====Run train.sh script at [20261210_1447] ====
+[2026-12-10 14:47:03] ----Training Starts Now----
+[2026-12-10 14:47:03] Using latest file: data/processed/sales_processed_20261210_1447.csv
+[2026-12-10 14:47:04] Metrics (data/processed/sales_processed_20261210_1447.csv): RMSE=6.1070 | MAE=5.3712 | R2=0.0500
+[20261210_1447] Tried scripts/train.sh but failed (exit=1, ERROR)
+====End [20261210_1447] ====
+====Run train.sh script at [20261229_1133] ====
+[20261229_1133] Tried scripts/train.sh but failed (exit=1, ERROR)
+====End [20261229_1133] ====
+====Run train.sh script at [20261229_1134] ====
+[20261229_1134] Tried scripts/train.sh but failed (exit=1, ERROR)
+====End [20261229_1134] ====
+====Run train.sh script at [20261229_1135] ====
+[20261229_1135] Tried scripts/train.sh but failed (exit=1, ERROR)
+====End [20261229_1135] ====
+====Run train.sh script at [20261229_1135] ====
+[20261229_1135] Tried scripts/train.sh but failed (exit=1, ERROR)
+====End [20261229_1135] ====
+====Run train.sh script at [20261229_1139] ====
+[2026-12-29 11:39:32] ----Training Starts Now----
+[2026-12-29 11:39:32] Using latest file: data/processed/sales_processed_20261229_1139.csv
+[2026-12-29 11:39:32] Metrics (data/processed/sales_processed_20261229_1139.csv): RMSE=6.3630 | MAE=5.5402 | R2=0.0199
+[20261229_1139] Tried scripts/train.sh but failed (exit=1, ERROR)
+====End [20261229_1139] ====
+====Run train.sh script at [20261229_1142] ====
+[2026-12-29 11:42:09] ----Training Starts Now----
+[2026-12-29 11:42:09] Using latest file: data/processed/sales_processed_20261229_1142.csv
+[2026-12-29 11:42:09] Metrics (data/processed/sales_processed_20261229_1142.csv): RMSE=6.3630 | MAE=5.5402 | R2=0.0199
+[2026-12-29 11:42:09] SUMMARY: Saved model to model/model_20261229_1142.pkl (RMSE=6.3630 | MAE=5.5402 | R2=0.0199)
+[20261229_1142] Finished scripts/train.sh (exit=0, OK)
+====End [20261229_1142] ====
+====Run train.sh script at [20261229_1148] ====
+[20261229_1148] Tried scripts/train.sh but failed (exit=1, ERROR)
+====End [20261229_1148] ====
+====Run train.sh script at [20261229_1149] ====
+[2026-12-29 11:49:31] ----Training Starts Now----
+[2026-12-29 11:49:31] Using latest file: data/processed/sales_processed_20261229_1149.csv
+[2026-12-29 11:49:31] Metrics (data/processed/sales_processed_20261229_1149.csv): RMSE=6.3630 | MAE=5.5402 | R2=0.0199
+[2026-12-29 11:49:31] SUMMARY: Saved model to model/model_20261229_1149.pkl (RMSE=6.3630 | MAE=5.5402 | R2=0.0199)
+[20261229_1149] Finished scripts/train.sh (exit=0, OK)
+====End [20261229_1149] ====
+====Run train.sh script at [20261229_1152] ====
+[20261229_1152] Tried scripts/train.sh but failed (exit=1, ERROR)
+====End [20261229_1152] ====
+====Run train.sh script at [20261229_1152] ====
+[20261229_1152] Tried scripts/train.sh but failed (exit=1, ERROR)
+====End [20261229_1152] ====
+====Run train.sh script at [20261229_1153] ====
+[20261229_1153] Tried scripts/train.sh but failed (exit=1, ERROR)
+====End [20261229_1153] ====
+====Run train.sh script at [20261229_1155] ====
+[20261229_1155] Tried scripts/train.sh but failed (exit=1, ERROR)
+====End [20261229_1155] ====
+====Run train.sh script at [20261229_1157] ====
+[2026-12-29 11:57:12] ----Training Starts Now----
+[2026-12-29 11:57:12] Using latest file: data/processed/sales_processed_20261229_1157.csv
+[2026-12-29 11:57:12] Metrics (data/processed/sales_processed_20261229_1157.csv): RMSE=6.3630 | MAE=5.5402 | R2=0.0199
+[2026-12-29 11:57:12] SUMMARY: Saved model to model/model_20261229_1157.pkl (RMSE=6.3630 | MAE=5.5402 | R2=0.0199)
+[20261229_1157] Finished scripts/train.sh (exit=0, OK)
+====End [20261229_1157] ====
+====Run train.sh script at [20261229_1200] ====
+[2026-12-29 12:00:11] ----Training Starts Now----
+[2026-12-29 12:00:11] Using latest file: data/processed/sales_processed_20261229_1200.csv
+[2026-12-29 12:00:12] Metrics (data/processed/sales_processed_20261229_1200.csv): RMSE=6.3630 | MAE=5.5402 | R2=0.0199
+[2026-12-29 12:00:12] SUMMARY: Saved model to model/model_20261229_1200.pkl (RMSE=6.3630 | MAE=5.5402 | R2=0.0199)
+[20261229_1200] Finished scripts/train.sh (exit=0, OK)
+====End [20261229_1200] ====
